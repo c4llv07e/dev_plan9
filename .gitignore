@@ -1,0 +1,16 @@
+.*
+*.o
+*.o.*
+*.a
+*.s
+*.ko
+*.so
+*.so.dbg
+modules.builtin
+Module.symvers
+!.gitignore
+!.mailmap
+*.orig
+*.order
+*.mod.c
+*.mod
